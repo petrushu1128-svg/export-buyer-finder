@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-06T09:41:41.189949+00:00",
+  "updated_at": "2026-12-07T10:48:27.884637+00:00",
   "source": "Google News public RSS",
   "disclaimer": "News results are not proof of imports or buyer intent. Country is query context.",
   "items": [
+    {
+      "title": "Singapore halts biomass operations at power plant after silo blast kills worker - BioEnergy Times",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMktjYlN5aUJ2UmhpQmhCZXVkT25aWTh6MzV2M2l2NWF2VjY4OWpRZUFYVmwyMVJwWnJmcEd6SHRoX1ZScVg1X0h1clBYWlhjYzByTjhXR3I0djhFTHE4MlEtSnYzTjNSR0VMdzM2V0JIZWdOWW9EUTdSTHZqQ3duX2x6UzVUMmw2X2t4Wl94WVFpTkVEeUI2N0FrQ3lLbXp1R3Zac3cxNVdMTm8?oc=5",
+      "country_context": "Singapore",
+      "published": "2026-12-07T09:31:05+00:00",
+      "query": "\"wood pellets\" \"power plant\" Singapore",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "[9517.T FY2026 Q2 Earnings Call] Erex Posts 84% Drop in First-Half Operating Profit but Beats Plan; Full-Year Progress at 7.3% Leaves ¥7.4 Billion Hinging on Second Half as Futures Stay Elevated - finance.biggo.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vXzh1clUwcEtmM0NfM2dNTnA3QTdmejVUY2dZWElEV3VNcXFmT3dpYjhKdWhFUFN2YlBYOUNQa00wUzk4SmNNX1hrWmpXUWd5WHUzQ2J0TlNDZ19qZVgxQg?oc=5",
+      "country_context": "Cambodia",
+      "published": "2026-12-07T06:24:00+00:00",
+      "query": "\"wood pellets\" \"power plant\" Cambodia",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "Singapore Halts Biomass Work at Power Plant After Fatal Silo Blast - Wood Central",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11TFRvTmZZVDBVdWdjU01MczlxQnM3TjZfTVJyd0M2QnY4VFN3eXc0TlhxaGRsWXdKakRxWUZQdElOckNHdG1sOHFzdU1qODV0djBTU0JJVXRwaU9nTjZRbjI1MGJLSTA0VmtJYQ?oc=5",
+      "country_context": "Singapore",
+      "published": "2026-12-06T18:02:15+00:00",
+      "query": "\"wood pellets\" \"power plant\" Singapore",
+      "classification": "unverified_news_signal"
+    },
     {
       "title": "China’s Hongfa opens automotive electronics plant in northern Vietnam - Theinvestor",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNek1oQ0lOMUE3VjVHNW5qWFdFaEd0bGY2VXVNMDBzb2dVTzZfRW5TUTlzcWQ4MVFTZmZiU09BZ3k1N3hKSDBZV0RZYlI3UnZ3T3hYRU5sdTB2dFY1NWZBaTFoejlFYlBNMjVSTFFoLV9MLWtNYm1LTTg3dEN3VVRuTHFkQlZ1c2MzZEFfZ2RQa2xPSEhQT2ZzQmFNaWotbThjc0g4Rzdn?oc=5",
@@ -278,9 +302,9 @@
     {
       "title": "New Brunswick coal-fired generating station switching to wood pellets - Toronto Star",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWGNROXE2NWU1R2JCLUNzNm9CWkRPeGdkNExHRHhicExHdzh3SWxGOXotX2Fqd0lydXFlbm1wM3hwRnpfMi1TNkVuZ1VORGVwdDBpRGZoc19nemdUT0lJUXpIUUhialpUM1ZCOXg1a3BPSUFOZVhHNjBaczhRcERFTUt6RnNadnUzYkt4d1RJMkJVbzg4ZDlYcWF1bzBqN1FWTWVSNjRYUnlnQVNMWHJmaEVLdEZkQVpmMWZreld3d25WektXSzIwcEtYcUlZNnFqekRLLWhRM2tDQl91MzNZRGxwT0Jmb1ZKS3NidWFlR3RDakxwcFZoQkU2UHlkYVczeHZNem85SG1WLUU?oc=5",
-      "country_context": "Bahrain",
+      "country_context": "India",
       "published": "2026-09-17T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Bahrain",
+      "query": "\"wood pellets\" \"power plant\" India",
       "classification": "unverified_news_signal"
     },
     {
@@ -414,9 +438,9 @@
     {
       "title": "Japan’s 1.1GW Taketoyo biomass-coal plant to revamp safety systems - Bioenergy Insight Magazine",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYk9RQjl1VGVQMUtBM3BhdkNTSVlMWUs1cm8xV0t4WmtoNDNETzhfVFB1dEQzZW5UMXU1LW5haF9SeWhWYm9FWnB1XzQyOUdVSmk3aU1OSUhadkxKT0tqRVE0V2tVRzF5d3FiMW4zZGMwRE5DSXNUbXVuQTBtYlFTV094Zmp3VzJSUUVCbHp0S0pJWS12ZWhQeUl1M2lTb2VNQWpHVQ?oc=5",
-      "country_context": "India",
+      "country_context": "Japan",
       "published": "2026-08-04T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" India",
+      "query": "\"wood pellets\" \"power plant\" Japan",
       "classification": "unverified_news_signal"
     },
     {
@@ -486,9 +510,9 @@
     {
       "title": "Renova confirms plans to restart Tokushima Tsuda Biomass Power Plant in late July - Biomass Magazine",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlRMQndaSlRRWTkzT3p5ZjRoM3JabXRBaFBYeGJGN0MzMTA5WkVCdnpFT2tBcU1JczVXRWt5dWU4SDVYNmxIOEVrZ0xCU1Y4Rm1RcHlaQlRRbGNSUU41ZnRFNmdCcFRwMVZ3QWV0UWRUdElUZlRVU1pUazJ4WHhxc0FDblJxcENfQmVtVDlRTTg2N3JoQTJrYXNQT0dReFA4bEZqVFEzLWN6eFBpUnZVZjVMSGg0a0YycFE?oc=5",
-      "country_context": "Sri Lanka",
+      "country_context": "Japan",
       "published": "2026-07-22T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Sri Lanka",
+      "query": "\"wood pellets\" \"power plant\" Japan",
       "classification": "unverified_news_signal"
     },
     {
@@ -591,7 +615,7 @@
       "title": "Erex announces plans to construct 112 MW biomass power plant in Japan - Biomass Magazine",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEUtY1FORjM3dWp0SUVzVnA1a0VuNGVGWlJiVnNzbGhxb3AtaWM1Y1NHRGxtc3duX28tYVJOUzlVT1Iyc1VHVEFSTU1ab2hGLWlzVnZKWFZuNW40MjBQcmhCTTNfTlh4UnNhR3lIa1d6T041bndOR2ZoVlp2YjVfWFRyS0lZTkxPQjh3NTQwRzRzWFk1N1BxQmJEZ2M0QXE1LTlBUnNiT0NCQQ?oc=5",
       "country_context": "Japan",
-      "published": "2026-05-27T07:00:00+00:00",
+      "published": "2026-05-27T23:09:35+00:00",
       "query": "\"wood pellets\" \"power plant\" Japan",
       "classification": "unverified_news_signal"
     },
@@ -846,9 +870,9 @@
     {
       "title": "Are Wood Pellets Worth Billions In Subsidies? Drax Faces A Reckoning - Forbes",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGt6d2NaU1I1SE1fYktCUzRPNC1xbDhvcllMcTNfd0tQSHBfYzFNVU9OSXkwOTNaNlBsT2M4eWdZdWgtcFc4MGxPN1ZYRVhYY3dmWnlsejF0T3duQUo3ZFd1UFEzcXBqbHNNb0RYVXZTUmlrTF9fbWZEUnhaeFF2RXlWVUl1b3BZWGJUalhLNGNqbzVlSzRHZ2dtemJ2NEtPbmVHaEJ4eXhPZEpnckNCakRfUkdESTNBRHZYZHl2SjE?oc=5",
-      "country_context": "Singapore",
+      "country_context": "Philippines",
       "published": "2026-01-28T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Singapore",
+      "query": "\"wood pellets\" \"power plant\" Philippines",
       "classification": "unverified_news_signal"
     },
     {
@@ -878,9 +902,9 @@
     {
       "title": "Bioenergy and Biofuels - Our World in Data",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85ME4wYkd3b2xpWDlWZ2ZaM2pvRjd4cUpRZ2xyZGZjbXJyYkJVUlhSVTdoTk5FTk9LRHVERzF3LTMzVWxtX2dIUUdiMVpZZzJsVm9TaHgxV1E?oc=5",
-      "country_context": "United Arab Emirates",
+      "country_context": "Kuwait",
       "published": "2026-01-12T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" United Arab Emirates",
+      "query": "\"wood pellets\" \"power plant\" Kuwait",
       "classification": "unverified_news_signal"
     },
     {
@@ -2142,9 +2166,9 @@
     {
       "title": "Drax power plant could lose subsidies over compliance - BBC",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xcUdGNEt1bVJJRHdtWHdfamY3dC15cnhuazZ2QjdNOFViSUZSci1DRjB6MVY3YTNTYjdtc0V4Z3VrcTVNRW5McTVmWU5JSFVjUXdyWHJDaktqdUR3R3ZaMGJ3LWV0a2dUeHB5TmJ2ZVRkZ0k?oc=5",
-      "country_context": "Nepal",
+      "country_context": "Uzbekistan",
       "published": "2023-07-04T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" Uzbekistan",
       "classification": "unverified_news_signal"
     },
     {
@@ -2902,9 +2926,9 @@
     {
       "title": "From plant to port: The journey of a compressed wood pellet - Drax Global",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFpaM0lNUDduLVlvVTR6QjlaYmdXb0FrWGlYWFJESDl1a3paREFMZTY5cjhsczlMdDRvUUUzWGJQSndfaTJjUXpheEVFLWo2bmZHSk55Q3Zja1ZhZHZuX3ZkZ29CcWE3NXVVaXFzZG02dnVJWVZQdXJjeDMybVNJWi1wYVFvVUZiT2oxODNWQU9jN2J0WVZpTTYtOFF6dw?oc=5",
-      "country_context": "Kuwait",
+      "country_context": "Nepal",
       "published": "2017-02-23T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Kuwait",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -3030,9 +3054,9 @@
     {
       "title": "Rodenhuize Power Station - Power Technology",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1reUhvMENidUtMY19UWF9EX21VOWZjX0oxVEFybTJ2MDM0WWV5NDhZMHcyY3RpdUNzdjFBM21GTHdGZHRCMHFmbnVveVdBNGp1WHVBX0pOb1NONElvTFFpcmVnNEsycXJqcnpaeGJucXNmZkxJc2c?oc=5",
-      "country_context": "Kuwait",
+      "country_context": "Mongolia",
       "published": "2014-11-18T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Kuwait",
+      "query": "\"wood pellets\" \"power plant\" Mongolia",
       "classification": "unverified_news_signal"
     },
     {
@@ -3068,5 +3092,11 @@
       "classification": "unverified_news_signal"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "country": "Oman",
+      "query": "\"wood pellets\" \"power plant\" Oman",
+      "error": "HTTPError"
+    }
+  ]
 }
