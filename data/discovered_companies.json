@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09T17:13:51.878958+00:00",
+  "updated_at": "2026-12-10T18:47:06.243625+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 416,
+    "articles_checked": 408,
     "candidate_records": 8,
-    "feed_errors": 0
+    "feed_errors": 4
   },
   "items": [
     {
@@ -123,5 +123,26 @@
       "first_seen": "2026-10-29T15:51:57.452561+00:00"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "country": "China",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Singapore",
+      "sector": "power_generation",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Philippines",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Bangladesh",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    }
+  ]
 }
