@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10T18:47:06.243625+00:00",
+  "updated_at": "2026-12-11T20:00:13.088352+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 408,
+    "articles_checked": 383,
     "candidate_records": 8,
-    "feed_errors": 4
+    "feed_errors": 19
   },
   "items": [
     {
@@ -125,23 +125,98 @@
   ],
   "errors": [
     {
-      "country": "China",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Singapore",
+      "country": "South Korea",
       "sector": "power_generation",
       "error": "HTTPError"
     },
     {
-      "country": "Philippines",
+      "country": "Taiwan",
+      "sector": "power_generation",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Pakistan",
       "sector": "industrial_heat",
       "error": "HTTPError"
     },
     {
-      "country": "Bangladesh",
+      "country": "Sri Lanka",
+      "sector": "pellet_distribution",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Cambodia",
       "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Myanmar",
+      "sector": "power_generation",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Myanmar",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Myanmar",
+      "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "United Arab Emirates",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "United Arab Emirates",
+      "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "United Arab Emirates",
+      "sector": "pellet_distribution",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Saudi Arabia",
+      "sector": "power_generation",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Saudi Arabia",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Saudi Arabia",
+      "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Turkey",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Turkey",
+      "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Turkey",
+      "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Turkey",
+      "sector": "pellet_distribution",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Turkey",
+      "sector": "pellet_distribution",
       "error": "HTTPError"
     }
   ]
