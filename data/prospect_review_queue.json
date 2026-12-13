@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T20:14:58.725105+00:00",
+  "updated_at": "2026-12-13T19:35:43.501268+00:00",
   "disclaimer": "Research queue only; no company size, pellet usage, active purchasing, or source validity independently verified.",
   "stats": {
-    "unique_name_country_pairs": 10,
-    "needs_review": 10
+    "unique_name_country_pairs": 12,
+    "needs_review": 12
   },
   "items": [
     {
@@ -89,6 +89,46 @@
     {
       "company_name": "K-One Corp",
       "country_context": "Malaysia",
+      "sectors": [
+        "pellet_distribution"
+      ],
+      "discovery_sources": [
+        "discovery"
+      ],
+      "evidence_urls": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHE1MWJSOF9OZTdWNzZLZTdIMEl0UWh1aWlSd3dyandIeUJMSUEyVzVpZkdPakluZDJ5Y2NVQ09sSUEyX2l4RUYxUlM5dXRBUVhYZGh3QTQ1dE4xYXhCY3ZiVmk5NGZRM2w1WXQwOTBPZDNMQUowRmJVeE0zMG1ZT1ZUaWJfa2dYSWVMeGxpbTUxWkFBTTVTcV9OTjltMG1GbEFBd0R2LWRGSmZ6QnoxWlNWZEgzZ0tuckg4VFh4S081M0dBRkt4b3I2cW0?oc=5"
+      ],
+      "official_website": null,
+      "public_business_email": null,
+      "wood_pellet_use_confirmed": false,
+      "active_purchase_confirmed": false,
+      "large_company_confirmed": false,
+      "review_status": "needs_manual_evidence_review",
+      "priority": "research"
+    },
+    {
+      "company_name": "K-One Corp",
+      "country_context": "Philippines",
+      "sectors": [
+        "pellet_distribution"
+      ],
+      "discovery_sources": [
+        "discovery"
+      ],
+      "evidence_urls": [
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHE1MWJSOF9OZTdWNzZLZTdIMEl0UWh1aWlSd3dyandIeUJMSUEyVzVpZkdPakluZDJ5Y2NVQ09sSUEyX2l4RUYxUlM5dXRBUVhYZGh3QTQ1dE4xYXhCY3ZiVmk5NGZRM2w1WXQwOTBPZDNMQUowRmJVeE0zMG1ZT1ZUaWJfa2dYSWVMeGxpbTUxWkFBTTVTcV9OTjltMG1GbEFBd0R2LWRGSmZ6QnoxWlNWZEgzZ0tuckg4VFh4S081M0dBRkt4b3I2cW0?oc=5"
+      ],
+      "official_website": null,
+      "public_business_email": null,
+      "wood_pellet_use_confirmed": false,
+      "active_purchase_confirmed": false,
+      "large_company_confirmed": false,
+      "review_status": "needs_manual_evidence_review",
+      "priority": "research"
+    },
+    {
+      "company_name": "K-One Corp",
+      "country_context": "Singapore",
       "sectors": [
         "pellet_distribution"
       ],
