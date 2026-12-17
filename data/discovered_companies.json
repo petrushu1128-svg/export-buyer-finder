@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T14:45:31.828505+00:00",
+  "updated_at": "2026-12-17T10:22:53.509289+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 386,
+    "articles_checked": 425,
     "candidate_records": 11,
-    "feed_errors": 15
+    "feed_errors": 3
   },
   "items": [
     {
@@ -167,78 +167,18 @@
   ],
   "errors": [
     {
-      "country": "Indonesia",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Bangladesh",
+      "country": "Vietnam",
       "sector": "power_generation",
       "error": "HTTPError"
     },
     {
-      "country": "Bangladesh",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Bangladesh",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Bangladesh",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Pakistan",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Pakistan",
+      "country": "Singapore",
       "sector": "pellet_distribution",
       "error": "HTTPError"
     },
     {
-      "country": "Sri Lanka",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Cambodia",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Cambodia",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Cambodia",
+      "country": "Philippines",
       "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Cambodia",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Saudi Arabia",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Turkey",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Turkey",
-      "sector": "pellet_distribution",
       "error": "HTTPError"
     }
   ]
