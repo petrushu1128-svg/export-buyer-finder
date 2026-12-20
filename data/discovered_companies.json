@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-19T09:34:22.997058+00:00",
+  "updated_at": "2026-12-20T09:41:05.863808+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 0,
+    "articles_checked": 395,
     "candidate_records": 11,
-    "feed_errors": 152
+    "feed_errors": 6
   },
   "items": [
     {
@@ -178,47 +178,7 @@
     },
     {
       "country": "Japan",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Japan",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Japan",
       "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Japan",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Japan",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Japan",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "South Korea",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "South Korea",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "South Korea",
-      "sector": "industrial_heat",
       "error": "HTTPError"
     },
     {
@@ -232,187 +192,7 @@
       "error": "HTTPError"
     },
     {
-      "country": "South Korea",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "South Korea",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "South Korea",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
       "country": "China",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "China",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "China",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "China",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "China",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "China",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "China",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "China",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Taiwan",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Taiwan",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Taiwan",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Taiwan",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Taiwan",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Taiwan",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Taiwan",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Taiwan",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "India",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "India",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "India",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "India",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "India",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "India",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "India",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "India",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Vietnam",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Vietnam",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Vietnam",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Vietnam",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Vietnam",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Vietnam",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Vietnam",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Vietnam",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Thailand",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Thailand",
       "sector": "power_generation",
       "error": "HTTPError"
     }
