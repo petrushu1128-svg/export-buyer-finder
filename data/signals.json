@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T07:25:15.117266+00:00",
+  "updated_at": "2026-12-21T08:09:54.347693+00:00",
   "source": "Google News public RSS",
   "disclaimer": "News results are not proof of imports or buyer intent. Country is query context.",
   "items": [
@@ -177,6 +177,14 @@
       "country_context": "Cambodia",
       "published": "2026-11-04T08:00:00+00:00",
       "query": "\"wood pellets\" \"power plant\" Cambodia",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "Drax plans a £20B AI data centre at Britain’s largest power station - The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUWt5U0lNRlpaeF92eHZPeVM1emRzM0w5eFRzaUNlWHphb1otOTRxNXU0eHFhcDRFTjVMcmJ0T2JSWWhyZmc1VU1aM0FqZDRPbFpYckM4dXJFQ2E4OWc5NWFKT3VfaGRHeTBMcl9ITGMwbFdDMklVUzI1c3lBVldEQ24yNVdQbm5SUFU0WVlURU8?oc=5",
+      "country_context": "Qatar",
+      "published": "2026-11-04T08:00:00+00:00",
+      "query": "\"wood pellets\" \"power plant\" Qatar",
       "classification": "unverified_news_signal"
     },
     {
@@ -374,9 +382,9 @@
     {
       "title": "New Brunswick coal-fired generating station switching to wood pellets - CTV News",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNU5SaTgySXM4QTVxYVhhRFcxQW13STVpcDJRMzlUTERYRFBiWjc4R0FtY01pemRfQ256YWhQUzYyWHRWVVFWa0xqNy1UOXhCWFJYdGF2MHZEUnpkOWV4OFhBZV9vcnYzajk5Rnd6djlrVHRCSFZVbGNNVktuZ0VQQlVXdlhyMG42ZHZrTmRQRjJlckE1QXl2ZmFHb2tDVnRjUHZxS1RyQlBrLXlNZ0lkdFdzLUw1WUd4RTlfdjNkWHZwNDltSkhNMVBtdVE5QQ?oc=5",
-      "country_context": "China",
+      "country_context": "India",
       "published": "2026-09-17T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" China",
+      "query": "\"wood pellets\" \"power plant\" India",
       "classification": "unverified_news_signal"
     },
     {
@@ -1630,9 +1638,9 @@
     {
       "title": "Forest biomass growth to soar through 2030, impacting tropical forests - Mongabay",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDU1cGdZemFqYUNLTHhIU2EtM053TnFrUDZVZ3ZHV3Q3SWFBM3paYWJCaFUtMlZVUHJwTm1mVS0zYmg1ZDNQLWpqaUtkVmFVaEM2QjZkeDE0a0k1Mno1M2ptUW1tbllIZ3pPaE0wNFJDVHRMeUhScWVPT055bXN5cFhxNEdENjdURkFYd0xQaFJZZi1HdXMxSC16OFNBTGc0dEpxMzUta9IBrAFBVV95cUxQRTBfamUxX29qdFE3ZVdNbU04RUxEVmdxTklkTFZYaGlsVWtaR2tVQ0ZLajBYTVJCUzJPWkxKMl9Ga2RaVG91MEV5UWZRTUNzRldDVThDeFVxdXdVeFZ1Vk5wWEgzaXRUVlg0STRWNXJnNy0tdTZraWRhVk1XWGpEcGp4SVROMVhWb050UzlDRzFISXRaTVdHQkhELVA0MjJnZjBZdmRTTzUyMTZJ?oc=5",
-      "country_context": "Nepal",
+      "country_context": "Taiwan",
       "published": "2025-03-06T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" Taiwan",
       "classification": "unverified_news_signal"
     },
     {
@@ -2070,9 +2078,9 @@
     {
       "title": "Ceny truskawek na Giełdzie Goławin [21.05.2024] - e-Sadownictwo",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVAtV3N4emh0QkIyd0UyUlFjV3h1d21zX3FZNVhjenBndkpEWnBlSVpiYkJ3bTRQRGlFLVZVLXhISFpxNE81Um11Qmwzbl9iVmF4MUJrMGpndERqQXNZRkNoY2RRRVVfNkZiaHhEVlhHc1F4ZFBVYmZiN2hJdFdwak8tSmhtRTJndHlQa2pvZExqVmtfN1RtaVJkOUhlcnFqdUE?oc=5",
-      "country_context": "Saudi Arabia",
+      "country_context": "United Arab Emirates",
       "published": "2024-05-21T07:00:00+00:00",
-      "query": "\"wood pellets\" \"buy\" Saudi Arabia",
+      "query": "\"wood pellets\" \"buy\" United Arab Emirates",
       "classification": "unverified_news_signal"
     },
     {
@@ -2182,9 +2190,9 @@
     {
       "title": "Drax: UK power station still burning rare forest wood - BBC",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zaV9IYnlqTnNjYXJQMmRXSXFHV193Wm9iZ0xaRFc4Nkk3aGVQMEVlaDJ0U3c4UUxjdGhiVlBfVjdIZmFYWnhQWjljcE04eDlJUHRoQndTUElEOFZvYnpQLUNDTQ?oc=5",
-      "country_context": "Turkey",
+      "country_context": "Nepal",
       "published": "2024-02-28T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Turkey",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -2438,9 +2446,9 @@
     {
       "title": "Drax power plant could lose subsidies over compliance - BBC",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xcUdGNEt1bVJJRHdtWHdfamY3dC15cnhuazZ2QjdNOFViSUZSci1DRjB6MVY3YTNTYjdtc0V4Z3VrcTVNRW5McTVmWU5JSFVjUXdyWHJDaktqdUR3R3ZaMGJ3LWV0a2dUeHB5TmJ2ZVRkZ0k?oc=5",
-      "country_context": "Uzbekistan",
+      "country_context": "Nepal",
       "published": "2023-07-04T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Uzbekistan",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -2456,7 +2464,7 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2RIVDNqUHc0UDRHNmN1Tmp6Nk1MVVhvb3lNclF2N0NHM25IS0Ryd0E4WWdFOUZQWUlqM0VSUmlsSF9wV2ZoeDRhWVJBZzVtT056N1EwdElHZUl0TUhZbm4yNFJNU2EyY3ROY1laTFR3QkFJeVFNZExBbHlyLXhhcnNtSENWOG5OYnFJTWV3VGtKWDM3eV95UGxyOFlkVW1HMW1kNUh3SVFQNUo1TkE?oc=5",
       "country_context": "Malaysia",
       "published": "2023-05-15T11:03:59+00:00",
-      "query": "\"wood pellets\" \"buy\" Malaysia",
+      "query": "\"wood pellets\" \"power plant\" Malaysia",
       "classification": "unverified_news_signal"
     },
     {
@@ -2926,9 +2934,9 @@
     {
       "title": "Tees Renewable Energy Plant, Teesside - Power Technology",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BTWFoaThXTzZUc0pIbGFYZF9lYlYxdmN1OGMzOTFJS0ZmcEFGNXpINUxubnFBU3B5Z3dIT0JUYVhZdTROeXJoMjR4TFZpbEIwTmotRktCelh1ZHBWUkEtR2FjSmIxU0t5UUxqVU1sOUlFRW1La09UX3BmaGw?oc=5",
-      "country_context": "Nepal",
+      "country_context": "Kuwait",
       "published": "2020-10-16T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" Kuwait",
       "classification": "unverified_news_signal"
     },
     {
@@ -2998,9 +3006,9 @@
     {
       "title": "Wood Pellets Market Size, Share & Forecast Report, 2034 - Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONDRIU293eFVMQUtZQ2hIYVE5NWs2RzJKODEya0VDSTdERjdET20zbHdPc3hNZm94THpuNktXRU8yQ3dBQ3dPQ0xwR1ZnWE1XWjRzRFlCamo1NjV1akdoVlR4bDRsYUFYVDN3Um9WLU4zWlg5aUloYkNRR2JqU05wSEtYMlNPRU5DYUhJ?oc=5",
-      "country_context": "China",
+      "country_context": "India",
       "published": "2019-07-15T14:05:52+00:00",
-      "query": "\"wood pellets\" \"buy\" China",
+      "query": "\"wood pellets\" \"buy\" India",
       "classification": "unverified_news_signal"
     },
     {
@@ -3420,5 +3428,66 @@
       "classification": "unverified_news_signal"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "country": "Malaysia",
+      "query": "\"wood pellets\" \"buy\" Malaysia",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Philippines",
+      "query": "\"wood pellets\" \"tender\" Philippines",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Bangladesh",
+      "query": "\"wood pellets\" \"buy\" Bangladesh",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Bangladesh",
+      "query": "\"wood pellet\" \"importer\" Bangladesh",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Sri Lanka",
+      "query": "\"wood pellets\" \"buy\" Sri Lanka",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Myanmar",
+      "query": "\"wood pellets\" \"buy\" Myanmar",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Laos",
+      "query": "\"wood pellets\" \"buy\" Laos",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Brunei",
+      "query": "\"wood pellets\" \"tender\" Brunei",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Mongolia",
+      "query": "\"wood pellets\" \"tender\" Mongolia",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Kazakhstan",
+      "query": "\"wood pellets\" \"power plant\" Kazakhstan",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Saudi Arabia",
+      "query": "\"wood pellet\" \"importer\" Saudi Arabia",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Qatar",
+      "query": "\"wood pellet\" \"importer\" Qatar",
+      "error": "HTTPError"
+    }
+  ]
 }
