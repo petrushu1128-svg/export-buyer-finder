@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-22T08:15:45.872110+00:00",
+  "updated_at": "2026-12-23T08:05:19.328961+00:00",
   "source": "Google News public RSS",
   "disclaimer": "News results are not proof of imports or buyer intent. Country is query context.",
   "items": [
+    {
+      "title": "South Korea Funds Research on Cleaner Heating and Carbon Credits in Uzbekistan - The Times Of Central Asia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjMzMkVlMjNYMlpVeGtncmZsZFZTQmZXSlAtd01RZVZ4aUNWVzhhQlhhV0lnTEEtV1ZMTzFxWEdONmp2aUE4TjNSbDc5d3M0cmF6Skt6YVVLQk4zSDFldjc0Q2hrcDhFY05KR0NvWll4aVpLUGJJLWdRYXdXWTc0aF9zQQ?oc=5",
+      "country_context": "Uzbekistan",
+      "published": "2026-12-22T13:01:01+00:00",
+      "query": "\"wood pellets\" \"buy\" Uzbekistan",
+      "classification": "unverified_news_signal"
+    },
     {
       "title": "Noh & Partners agrees to buy 49.9% stake in SGC Green Power - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVGNjWTlXZ2Y3Z21STFNKWUhqaVAtRTVZSG9IVjJ6WkxlaUgxYTNWenFVZXJwNUtPaTZFSk9rMjdveElaTkF6SUUxYTlvZjBlZmd4d1czc1JIZWxiU2t2NWhxUmhJX1lwT0JsMGJteUpkdEg5N3BSeDdIbGVvSzU1etIBlAFBVV95cUxQVmFRRzZlbG5QTmZGODd2RGVPTEl5WV83WTJRdm9Xdm5YM3dGM3VrbDVCN0tyYnpBMURDd3RvbkNpOXlJX3pUQU1TQzBldnZvYTZnVzI5TVhhazVRdWE4bndhT1B2UkR0LVJyQUNmOVhEX3FnUl9aTVZnSDk4R2RpLWp6Y2ExQjl6NEJfQjlFcm16TnFW?oc=5",
@@ -174,9 +182,9 @@
     {
       "title": "Japan’s erex reaches 30% wood pellet co-firing in third Vietnam test - Bioenergy Insight Magazine",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb0VVM2NndkhWWGcyUWdLdGlocWVFQXhKR0RZWFJnaXFSUHZGUWd0Q19FWXl2N0FXYmlBRDF2ZW1YZkx1OHVsaldzZk5fZTJyYkh6S1FTRGo0NUpxMGdOVGlLekN3ZDl4VjZncnlQSldSQmRSb2dxQ29wTDNvTVRIQk5QekVOT1g0VWlaX3htaGl2ZHVYLWhRZVlIMG9TTk5LdnE4X1pn?oc=5",
-      "country_context": "Vietnam",
+      "country_context": "Cambodia",
       "published": "2026-11-04T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Vietnam",
+      "query": "\"wood pellets\" \"power plant\" Cambodia",
       "classification": "unverified_news_signal"
     },
     {
@@ -206,9 +214,9 @@
     {
       "title": "Japan's erex completes third biomass co-firing in Vietnam - Vietnam Investment Review - VIR",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMlc0eVVCSUZZWUs5eXg0dllqNzY2YnpHSUdPLWJ4cC1nb3Atc19iZHVDU1JoeENUTEhBNWxoQ2swYmxXa1J6ZWhyLVBwZDRvNFJydnZXSXJOLS01dGVtNnpkbzN1Mk9VSjhIR2RPWTJaRnYycEsyc3p1V1pKN3Q5aHA0S3FHd1MydUJZZS0tU0w?oc=5",
-      "country_context": "Vietnam",
+      "country_context": "Cambodia",
       "published": "2026-11-03T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Vietnam",
+      "query": "\"wood pellets\" \"power plant\" Cambodia",
       "classification": "unverified_news_signal"
     },
     {
@@ -382,9 +390,9 @@
     {
       "title": "New Brunswick coal-fired generating station switching to wood pellets - CTV News",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNU5SaTgySXM4QTVxYVhhRFcxQW13STVpcDJRMzlUTERYRFBiWjc4R0FtY01pemRfQ256YWhQUzYyWHRWVVFWa0xqNy1UOXhCWFJYdGF2MHZEUnpkOWV4OFhBZV9vcnYzajk5Rnd6djlrVHRCSFZVbGNNVktuZ0VQQlVXdlhyMG42ZHZrTmRQRjJlckE1QXl2ZmFHb2tDVnRjUHZxS1RyQlBrLXlNZ0lkdFdzLUw1WUd4RTlfdjNkWHZwNDltSkhNMVBtdVE5QQ?oc=5",
-      "country_context": "India",
+      "country_context": "Jordan",
       "published": "2026-09-17T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" India",
+      "query": "\"wood pellets\" \"power plant\" Jordan",
       "classification": "unverified_news_signal"
     },
     {
@@ -553,6 +561,14 @@
       "country_context": "Turkey",
       "published": "2026-08-05T07:00:00+00:00",
       "query": "\"wood pellets\" \"buy\" Turkey",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "JERA Hires Kawasaki Heavy Industries to Renovate Taketoyo Safety Systems in Japan - energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR0xSelFRaUx5YmxEeVBsU3VHM2JWcVdDNmYtUWNhYk53RVpQRE1ic0VyYmFfNDY4NXRmRV9Nb3hobzRaMGl6cEZ6ZGlZUmdlYjl6UHl6Q0htdXBZWXZ4TzJJNFV2VDVrSUczZ2dQNkVTc2ZlSzhUd3owV0JpS1FPVWxQQ2dRZnZwcE5DaUpwb21aNkZXT1B0YXJmU0s5ZU4xMkR0dXVZOA?oc=5",
+      "country_context": "United Arab Emirates",
+      "published": "2026-08-05T07:00:00+00:00",
+      "query": "\"wood pellets\" \"power plant\" United Arab Emirates",
       "classification": "unverified_news_signal"
     },
     {
@@ -1446,9 +1462,9 @@
     {
       "title": "Mieco Chipboard's unit, K-One Corp ink MoU for wood pellet supply deal - The Star",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHE1MWJSOF9OZTdWNzZLZTdIMEl0UWh1aWlSd3dyandIeUJMSUEyVzVpZkdPakluZDJ5Y2NVQ09sSUEyX2l4RUYxUlM5dXRBUVhYZGh3QTQ1dE4xYXhCY3ZiVmk5NGZRM2w1WXQwOTBPZDNMQUowRmJVeE0zMG1ZT1ZUaWJfa2dYSWVMeGxpbTUxWkFBTTVTcV9OTjltMG1GbEFBd0R2LWRGSmZ6QnoxWlNWZEgzZ0tuckg4VFh4S081M0dBRkt4b3I2cW0?oc=5",
-      "country_context": "Malaysia",
+      "country_context": "Singapore",
       "published": "2025-08-08T07:00:00+00:00",
-      "query": "\"wood pellet\" \"importer\" Malaysia",
+      "query": "\"wood pellet\" \"importer\" Singapore",
       "classification": "unverified_news_signal"
     },
     {
@@ -1638,9 +1654,9 @@
     {
       "title": "Forest biomass growth to soar through 2030, impacting tropical forests - Mongabay",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDU1cGdZemFqYUNLTHhIU2EtM053TnFrUDZVZ3ZHV3Q3SWFBM3paYWJCaFUtMlZVUHJwTm1mVS0zYmg1ZDNQLWpqaUtkVmFVaEM2QjZkeDE0a0k1Mno1M2ptUW1tbllIZ3pPaE0wNFJDVHRMeUhScWVPT055bXN5cFhxNEdENjdURkFYd0xQaFJZZi1HdXMxSC16OFNBTGc0dEpxMzUta9IBrAFBVV95cUxQRTBfamUxX29qdFE3ZVdNbU04RUxEVmdxTklkTFZYaGlsVWtaR2tVQ0ZLajBYTVJCUzJPWkxKMl9Ga2RaVG91MEV5UWZRTUNzRldDVThDeFVxdXdVeFZ1Vk5wWEgzaXRUVlg0STRWNXJnNy0tdTZraWRhVk1XWGpEcGp4SVROMVhWb050UzlDRzFISXRaTVdHQkhELVA0MjJnZjBZdmRTTzUyMTZJ?oc=5",
-      "country_context": "Taiwan",
+      "country_context": "Nepal",
       "published": "2025-03-06T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Taiwan",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -1734,9 +1750,9 @@
     {
       "title": "South Korea to shrink biomass energy subsidies after criticism over link to deforestation - 朝日新聞",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90aEFreUVSeVlJSFd2LU1rZWp4c3RiS2RfNWE5aXBBQjdZYlBST3VTb2dBQm9IMWFXZ1FGOUFfTzRvd0hUYnhYTFE4cHdNSE9aUWNPYjln?oc=5",
-      "country_context": "South Korea",
+      "country_context": "Indonesia",
       "published": "2025-01-23T08:00:00+00:00",
-      "query": "\"wood pellet\" \"importer\" South Korea",
+      "query": "\"wood pellet\" \"importer\" Indonesia",
       "classification": "unverified_news_signal"
     },
     {
@@ -2014,9 +2030,9 @@
     {
       "title": "Biomass power station produced four times emissions of UK coal plant, says report - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQlozeDRNYVg3WlBROHNwNmNSU2plYURnRHVtNU1xU20yWks1UXZ4T2dvWHQ5Mm1yQmxEN3dmcG1BY3JiS2N4dk1OY2kyT0tBb1EzbWRuQ2V6WFl5ZWJLQWFWQlFRUGYxSW1HZ21YNG5xUTVwd0NaOFdfQndRbWdtSG1iT05PWGhGeFozd1J2TTFaNk42QnU2eTdfdk56SGdRN2M1VzNIcnNmci1pQm5wMHJCVjRCNW9GdUg0Yi1fUEhsYkxCR2o2ckZ4R3NPVUpVTXhVTGwyaw?oc=5",
-      "country_context": "Taiwan",
+      "country_context": "Oman",
       "published": "2024-08-09T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Taiwan",
+      "query": "\"wood pellets\" \"power plant\" Oman",
       "classification": "unverified_news_signal"
     },
     {
@@ -2446,9 +2462,9 @@
     {
       "title": "Japanese firm Erex starts work on $20 mln biomass fuel plant - Theinvestor",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdDFDSmNsREVtbDNONm5FUVBrTDgzemVCRVhPNHQ4S3BCUlJfNDdZSXBxNV9HOVptQUxqM1c3NWdoNk1qdHB4R1RMYW12dWxHNzNPV1dWUE9iSkFveXVYbnlSZEx1YUZ0ZGY0YWFqWTBON0hFVEtVUUNpakFFbm1ZVTN2Zk9fclhyeWVZMVowTkVnZlN2OHUzMA?oc=5",
-      "country_context": "Vietnam",
+      "country_context": "Thailand",
       "published": "2023-07-06T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Vietnam",
+      "query": "\"wood pellets\" \"power plant\" Thailand",
       "classification": "unverified_news_signal"
     },
     {
@@ -2468,6 +2484,14 @@
       "classification": "unverified_news_signal"
     },
     {
+      "title": "Ninja Woodfire Outdoor Grill review: outdoor cooking without charcoal or gas - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15ZnZUeHdSa01nTWZCOXl0cnY1VU9yZ2VGNEhsc25ZOUFXbHIta2NBanVqRTFNVm9tR3J1MV81MzJsazVXeVB0cFNaWjhUYVhHQlE0QnJ1a0hod2s5?oc=5",
+      "country_context": "United Arab Emirates",
+      "published": "2023-05-21T07:00:00+00:00",
+      "query": "\"wood pellets\" \"buy\" United Arab Emirates",
+      "classification": "unverified_news_signal"
+    },
+    {
       "title": "BTM Resources banks on biomass RE business to turn around its flagging fortunes - The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM2RIVDNqUHc0UDRHNmN1Tmp6Nk1MVVhvb3lNclF2N0NHM25IS0Ryd0E4WWdFOUZQWUlqM0VSUmlsSF9wV2ZoeDRhWVJBZzVtT056N1EwdElHZUl0TUhZbm4yNFJNU2EyY3ROY1laTFR3QkFJeVFNZExBbHlyLXhhcnNtSENWOG5OYnFJTWV3VGtKWDM3eV95UGxyOFlkVW1HMW1kNUh3SVFQNUo1TkE?oc=5",
       "country_context": "Malaysia",
@@ -2478,9 +2502,9 @@
     {
       "title": "NGO Joint Statement Co-firing of Biomass in Coal Plants or Conversion of Coal Power Plants to Dedicated Biomass Power Plants is Greenwashing - Mighty Earth",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOR29mNS00bEpDSkpxaF9rT2NhY05WaklaX3FLRDBKaDZwc3dIVjVxa0ZteFkyY0JGcjBVRDJyX3k5SkFqZnZDVGdqdTJhTE5hazd1YUdCVWhUYy1BcWYwcUhld2JqOWpIRFBsZlRxM3BjMGVxM2laOGNRZ2M0c3BMRmtEMjg5dDZ4ek1idGloT1Y1NW8tank1Nm1hZ2c0eTdVVXVGT0hXZG9RSjloSF9FMjRILVpiTXltNFFlaWJmWGFpVFg0M1hEWnVTVjQtMjVpOVZlT2J2QWdkbUFQYUltbjNTRkV0VnBiTGc4ZnhrTDZtdGdpd0hEclg5WWdETUwwTHRz?oc=5",
-      "country_context": "Pakistan",
+      "country_context": "Sri Lanka",
       "published": "2023-04-11T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Pakistan",
+      "query": "\"wood pellets\" \"power plant\" Sri Lanka",
       "classification": "unverified_news_signal"
     },
     {
@@ -2528,7 +2552,7 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTWdOcHludXpRaHh4R3djck80REJyRHhDRzVQMnJ6RlNFZVpsRkd3VlZRcjV6RHdXUzhTUzY0UmZpVFNRLVRhTzJIcHVQSnJHN0dlRy1uMjVoODl1ei1jWE5OMEFzSUluWjVERmNvSmNuY05CY05nRGxKbFlVV0xWY2x4LW1jdEpTWDkyaWlwbUtPUXFYbU1IdktURmFGeTMtV0xtcdIBqgFBVV95cUxOcXRfaDJ2d3ZoX0hWV0Z5Z3JDNGF5LUdfLUhjdURfT25qaXRhR0oyQnZFTkcwRVNUd0JZVGd1Y1BJQUVnTHdqZ3ZaWExKRVV2eFBCM2xpSkkwQ1pSdTFKeGFLeHI1NElOWmMtVmROQlN4RUZaNmNJUFFnc2RleHc4Nmw3aHNUSEZkUkpvdUNPMmxJREpoN3RIc1h2MFFvLXFoempubG5KSkcxdw?oc=5",
       "country_context": "Turkey",
       "published": "2023-01-24T08:00:00+00:00",
-      "query": "\"wood pellet\" \"importer\" Turkey",
+      "query": "\"wood pellets\" \"power plant\" Turkey",
       "classification": "unverified_news_signal"
     },
     {
@@ -2668,7 +2692,7 @@
       "classification": "unverified_news_signal"
     },
     {
-      "title": "Temporary wood pellet shortage as residents rush to prepare for winter / Article - Latvian Public Media",
+      "title": "Temporary wood pellet shortage as residents rush to prepare for winter / Article - Latvian Public Service Media",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcGpzNjB6YUJwQWNWbU5nZ2dWaEdpd0FjZHVhSVJjdlVtb3hLQnFnUkdnakFqNWFHNnlsY1A2VTdLY1lfS2FEMlRLTkZiVVFNVURfdXBIZV9adldLOVdQYU5WbU1TUFp4TFp6WE04Y0U4dEFiSWlUdWJiZXZucUhhMm4zSHJFQndicHliTVBQMTVsVXY3U2U5eHlnbXoyVDhvWFVsV2wxZkdIaXB0NGpwcF9KV0hFZ1hhR19hdEMzZw?oc=5",
       "country_context": "India",
       "published": "2022-06-11T07:00:00+00:00",
@@ -3014,9 +3038,9 @@
     {
       "title": "Wood Pellets Market Size, Share & Forecast Report, 2034 - Fortune Business Insights",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONDRIU293eFVMQUtZQ2hIYVE5NWs2RzJKODEya0VDSTdERjdET20zbHdPc3hNZm94THpuNktXRU8yQ3dBQ3dPQ0xwR1ZnWE1XWjRzRFlCamo1NjV1akdoVlR4bDRsYUFYVDN3Um9WLU4zWlg5aUloYkNRR2JqU05wSEtYMlNPRU5DYUhJ?oc=5",
-      "country_context": "China",
+      "country_context": "India",
       "published": "2019-07-15T14:05:52+00:00",
-      "query": "\"wood pellets\" \"buy\" China",
+      "query": "\"wood pellets\" \"buy\" India",
       "classification": "unverified_news_signal"
     },
     {
@@ -3438,98 +3462,23 @@
   ],
   "errors": [
     {
-      "country": "Singapore",
-      "query": "\"wood pellets\" \"buy\" Singapore",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Philippines",
-      "query": "\"wood pellets\" \"power plant\" Philippines",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Bangladesh",
-      "query": "\"wood pellets\" \"buy\" Bangladesh",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Sri Lanka",
-      "query": "\"wood pellets\" \"power plant\" Sri Lanka",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Myanmar",
-      "query": "\"wood pellets\" \"buy\" Myanmar",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Myanmar",
-      "query": "\"wood pellets\" \"tender\" Myanmar",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Myanmar",
-      "query": "\"wood pellet\" \"importer\" Myanmar",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Cambodia",
-      "query": "\"wood pellets\" \"buy\" Cambodia",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Cambodia",
-      "query": "\"wood pellets\" \"power plant\" Cambodia",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Laos",
-      "query": "\"wood pellet\" \"importer\" Laos",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Brunei",
-      "query": "\"wood pellet\" \"importer\" Brunei",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Brunei",
-      "query": "\"wood pellets\" \"power plant\" Brunei",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Mongolia",
-      "query": "\"wood pellets\" \"power plant\" Mongolia",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Kazakhstan",
-      "query": "\"wood pellets\" \"power plant\" Kazakhstan",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Turkey",
-      "query": "\"wood pellets\" \"power plant\" Turkey",
-      "error": "HTTPError"
-    },
-    {
-      "country": "United Arab Emirates",
-      "query": "\"wood pellets\" \"buy\" United Arab Emirates",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Saudi Arabia",
-      "query": "\"wood pellets\" \"tender\" Saudi Arabia",
-      "error": "HTTPError"
-    },
-    {
       "country": "Oman",
-      "query": "\"wood pellets\" \"power plant\" Oman",
+      "query": "\"wood pellets\" \"buy\" Oman",
       "error": "HTTPError"
     },
     {
-      "country": "Indonesia",
-      "query": "\"wood pellet\" \"importer\" Indonesia",
+      "country": "Bahrain",
+      "query": "\"wood pellet\" \"importer\" Bahrain",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Nepal",
+      "query": "\"wood pellets\" \"tender\" Nepal",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Nepal",
+      "query": "\"wood pellet\" \"importer\" Nepal",
       "error": "HTTPError"
     }
   ]
