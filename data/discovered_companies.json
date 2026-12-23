@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-22T10:39:48.206457+00:00",
+  "updated_at": "2026-12-23T10:43:27.801017+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 421,
+    "articles_checked": 426,
     "candidate_records": 11,
-    "feed_errors": 4
+    "feed_errors": 8
   },
   "items": [
     {
@@ -167,23 +167,43 @@
   ],
   "errors": [
     {
-      "country": "Malaysia",
+      "country": "Philippines",
       "sector": "industrial_heat",
       "error": "HTTPError"
     },
     {
-      "country": "Singapore",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Singapore",
+      "country": "Indonesia",
       "sector": "pellet_distribution",
       "error": "HTTPError"
     },
     {
-      "country": "Philippines",
+      "country": "Bangladesh",
+      "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Bangladesh",
+      "sector": "pellet_distribution",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Pakistan",
       "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Sri Lanka",
+      "sector": "pellet_distribution",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Cambodia",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Cambodia",
+      "sector": "bbq_smoking",
       "error": "HTTPError"
     }
   ]
