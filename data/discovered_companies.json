@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T10:50:07.170087+00:00",
+  "updated_at": "2026-12-25T10:58:25.354672+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 430,
+    "articles_checked": 428,
     "candidate_records": 11,
-    "feed_errors": 5
+    "feed_errors": 0
   },
   "items": [
     {
@@ -165,31 +165,5 @@
       "first_seen": "2026-10-29T15:51:57.452561+00:00"
     }
   ],
-  "errors": [
-    {
-      "country": "Sri Lanka",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Saudi Arabia",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Turkey",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Turkey",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Turkey",
-      "sector": "pellet_distribution",
-      "error": "HTTPError"
-    }
-  ]
+  "errors": []
 }
