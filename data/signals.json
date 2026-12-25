@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:04:38.817762+00:00",
+  "updated_at": "2026-12-25T08:23:23.793014+00:00",
   "source": "Google News public RSS",
   "disclaimer": "News results are not proof of imports or buyer intent. Country is query context.",
   "items": [
@@ -166,9 +166,9 @@
     {
       "title": "Wood Pellets Market Size, Share, Trends 2036 - Future Market Insights",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTEJGU3JNbjJLSGFQNVZaLTdMRVUxM05FU1M5ZlM2UTZPQmV1RHlYQkRyRjc2ZTV6RzN3UXJPalc4eDZxbjVGM05uUHp6TWVHZFZYUG4tbHFBdXRMREtReWNRME9uVHNaangwaEtSQlo3UQ?oc=5",
-      "country_context": "Japan",
+      "country_context": "South Korea",
       "published": "2026-11-05T08:00:00+00:00",
-      "query": "\"wood pellets\" \"buy\" Japan",
+      "query": "\"wood pellets\" \"buy\" South Korea",
       "classification": "unverified_news_signal"
     },
     {
@@ -422,9 +422,9 @@
     {
       "title": "Belledune power plant to transition from coal to wood pellets as fuel - CBC",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS21pOVVmbEhLU1o3SkJvRXo4aTR0UFlUWVRqRnNydlJHYnk4ZFZMLUxraTZGTlhvV3AxWmJjbU81T05kMFZoNGdDRDVlUzBMMjJOYkRKbUUyVnowQ3JPSHc5cmdBMW1rUm1mdUhVWVJLdTA0ZmtrTktaWUIwRkhMN1ZYcFBQLWR1ankzQzJocVJNOXZMSTlIVkVlbzJidw?oc=5",
-      "country_context": "India",
+      "country_context": "China",
       "published": "2026-09-17T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" India",
+      "query": "\"wood pellets\" \"power plant\" China",
       "classification": "unverified_news_signal"
     },
     {
@@ -783,7 +783,7 @@
       "title": "Erex announces plans to construct 112 MW biomass power plant in Japan - Biomass Magazine",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEUtY1FORjM3dWp0SUVzVnA1a0VuNGVGWlJiVnNzbGhxb3AtaWM1Y1NHRGxtc3duX28tYVJOUzlVT1Iyc1VHVEFSTU1ab2hGLWlzVnZKWFZuNW40MjBQcmhCTTNfTlh4UnNhR3lIa1d6T041bndOR2ZoVlp2YjVfWFRyS0lZTkxPQjh3NTQwRzRzWFk1N1BxQmJEZ2M0QXE1LTlBUnNiT0NCQQ?oc=5",
       "country_context": "Japan",
-      "published": "2026-05-27T23:09:35+00:00",
+      "published": "2026-05-27T07:00:00+00:00",
       "query": "\"wood pellets\" \"power plant\" Japan",
       "classification": "unverified_news_signal"
     },
@@ -1102,9 +1102,9 @@
     {
       "title": "Bioenergy and Biofuels - Our World in Data",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85ME4wYkd3b2xpWDlWZ2ZaM2pvRjd4cUpRZ2xyZGZjbXJyYkJVUlhSVTdoTk5FTk9LRHVERzF3LTMzVWxtX2dIUUdiMVpZZzJsVm9TaHgxV1E?oc=5",
-      "country_context": "Sri Lanka",
+      "country_context": "Kuwait",
       "published": "2026-01-12T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Sri Lanka",
+      "query": "\"wood pellets\" \"power plant\" Kuwait",
       "classification": "unverified_news_signal"
     },
     {
@@ -1126,9 +1126,9 @@
     {
       "title": "‘Everything is worse since Drax came here’: US residents say wood-pellet plant harming their town | Mississippi - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWnEyVE5mTHNUN3pTYWp4aWE3QlVqSkNLS2J4S3o5UGFpQ1ZBY0dHa3phWENMRkpHWEF4UkVHLUJHX3ctYmFZMnRJWTVuWmRPQ2Y0Q1UtOUdLelZ3QTR3Nk0yQXFoZnhtR0JaUXRWcEdQbU5nLThoQ1RGbVFQbWM4SXJuNlNUUU5ibmxHZDRraEI?oc=5",
-      "country_context": "Philippines",
+      "country_context": "United Arab Emirates",
       "published": "2025-12-17T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Philippines",
+      "query": "\"wood pellets\" \"power plant\" United Arab Emirates",
       "classification": "unverified_news_signal"
     },
     {
@@ -1609,6 +1609,14 @@
       "country_context": "Malaysia",
       "published": "2025-06-03T07:00:00+00:00",
       "query": "\"wood pellets\" \"power plant\" Malaysia",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "The Ninja Woodfire delivers smoky BBQ goodness with zero hassle, and it just dropped to its lowest-ever price - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcmdIbVZOcC1KYVo4OU9ZVTVMQ1QyV1NSRWVvdXl5ejVycENBOGlpWnRhY0lPZU5IMnh5eXRHdUVrMjhvLVNmSGxmdkVGa1RmR001SFlmY19ya3djaHdTZ2UtdTRhdW83dHUtSzNGMWxqdVY5Wm10ZG5iVnk4Nk1tYUpMN05xY0J2UC1tV2ljWmcyQ0ptOHVBRi1nNzhpVkxTbUJMcmF4V2NJa3Z6Z0k3anlteHpsVnduRXNhODJrTktGV090MDMxTUtkZm5waGh1WVV1NnBqS2JSX21fQzM3RGt0cw?oc=5",
+      "country_context": "United Arab Emirates",
+      "published": "2025-05-26T07:00:00+00:00",
+      "query": "\"wood pellets\" \"buy\" United Arab Emirates",
       "classification": "unverified_news_signal"
     },
     {
@@ -2964,6 +2972,14 @@
       "classification": "unverified_news_signal"
     },
     {
+      "title": "Drax scraps plan for Europe's largest gas plant after climate protests - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOejlzVElxdTdiWDJ6Rm1YYm9mNWQzZk5XZHU1TnBtbEE5alZteFU0MTlzZkZad0trN3ZWQ1hDcmdSZlZfQ0VfeGV1TFhGRm1laHctUU0tUDF0VmVvTmppYVFFUTJUVFlBUUFOXzRISFBSU3JEUTQzV0RFZ1RzZXE0cUVIdC1TcndEZFRFSnIxdDVjWEcyS0NtbGZrX2Nkc0Q4THk1MA?oc=5",
+      "country_context": "United Arab Emirates",
+      "published": "2021-02-25T08:00:00+00:00",
+      "query": "\"wood pellets\" \"buy\" United Arab Emirates",
+      "classification": "unverified_news_signal"
+    },
+    {
       "title": "UK-owned pellet plant in US fined $2.5m over air quality breaches - BBC",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51Q0tjUVZscXRPQVlXS3llMWEwSkFpSzdzOTVFc2dkQ3dhRVk1WHh0R1J0Wm02ak1EYlpVWlF2NkpyeWhkR3Nyc3RFVHRaYm1DY3BVZUtMWkVFUTlSeVpfOFc2R3JrbVZyODNsN2NMSHE2b0NYekE?oc=5",
       "country_context": "Philippines",
@@ -2998,9 +3014,9 @@
     {
       "title": "Tees Renewable Energy Plant, Teesside - Power Technology",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BTWFoaThXTzZUc0pIbGFYZF9lYlYxdmN1OGMzOTFJS0ZmcEFGNXpINUxubnFBU3B5Z3dIT0JUYVhZdTROeXJoMjR4TFZpbEIwTmotRktCelh1ZHBWUkEtR2FjSmIxU0t5UUxqVU1sOUlFRW1La09UX3BmaGw?oc=5",
-      "country_context": "Saudi Arabia",
+      "country_context": "Kuwait",
       "published": "2020-10-16T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Saudi Arabia",
+      "query": "\"wood pellets\" \"power plant\" Kuwait",
       "classification": "unverified_news_signal"
     },
     {
@@ -3310,17 +3326,17 @@
     {
       "title": "From plant to port: The journey of a compressed wood pellet - Drax Global",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcFpaM0lNUDduLVlvVTR6QjlaYmdXb0FrWGlYWFJESDl1a3paREFMZTY5cjhsczlMdDRvUUUzWGJQSndfaTJjUXpheEVFLWo2bmZHSk55Q3Zja1ZhZHZuX3ZkZ29CcWE3NXVVaXFzZG02dnVJWVZQdXJjeDMybVNJWi1wYVFvVUZiT2oxODNWQU9jN2J0WVZpTTYtOFF6dw?oc=5",
-      "country_context": "Saudi Arabia",
+      "country_context": "Kuwait",
       "published": "2017-02-23T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Saudi Arabia",
+      "query": "\"wood pellets\" \"power plant\" Kuwait",
       "classification": "unverified_news_signal"
     },
     {
       "title": "Is wood a green source of energy? Scientists are divided - Science | AAAS",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQODFyckRtdFpJRXF2aUFLRnlEeXVYdHp3amhsWTYtNWo5NnJVTTBHYkxQY0l2QWhNeVAzbEp3Z2VDQlRtdE1JWHVlbXdOSEhRQW9GbmtWY04tYzhVQllyUkdLRTE0TUdDaWhja2FxaTNnb1RPN3Y4N0l1OW5ZSHZOaFJLQldIS3MxOEJDSy1vbWo?oc=5",
-      "country_context": "Oman",
+      "country_context": "Kuwait",
       "published": "2017-01-05T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Oman",
+      "query": "\"wood pellets\" \"power plant\" Kuwait",
       "classification": "unverified_news_signal"
     },
     {
@@ -3484,26 +3500,5 @@
       "classification": "unverified_news_signal"
     }
   ],
-  "errors": [
-    {
-      "country": "Uzbekistan",
-      "query": "\"wood pellet\" \"importer\" Uzbekistan",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Turkey",
-      "query": "\"wood pellets\" \"tender\" Turkey",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Qatar",
-      "query": "\"wood pellets\" \"power plant\" Qatar",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Kuwait",
-      "query": "\"wood pellets\" \"power plant\" Kuwait",
-      "error": "HTTPError"
-    }
-  ]
+  "errors": []
 }
