@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:23:23.793014+00:00",
+  "updated_at": "2026-12-26T07:58:59.398731+00:00",
   "source": "Google News public RSS",
   "disclaimer": "News results are not proof of imports or buyer intent. Country is query context.",
   "items": [
@@ -414,9 +414,9 @@
     {
       "title": "New Brunswick coal-fired generating station switching to wood pellets - Toronto Star",
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWGNROXE2NWU1R2JCLUNzNm9CWkRPeGdkNExHRHhicExHdzh3SWxGOXotX2Fqd0lydXFlbm1wM3hwRnpfMi1TNkVuZ1VORGVwdDBpRGZoc19nemdUT0lJUXpIUUhialpUM1ZCOXg1a3BPSUFOZVhHNjBaczhRcERFTUt6RnNadnUzYkt4d1RJMkJVbzg4ZDlYcWF1bzBqN1FWTWVSNjRYUnlnQVNMWHJmaEVLdEZkQVpmMWZreld3d25WektXSzIwcEtYcUlZNnFqekRLLWhRM2tDQl91MzNZRGxwT0Jmb1ZKS3NidWFlR3RDakxwcFZoQkU2UHlkYVczeHZNem85SG1WLUU?oc=5",
-      "country_context": "Nepal",
+      "country_context": "India",
       "published": "2026-09-17T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" India",
       "classification": "unverified_news_signal"
     },
     {
@@ -734,9 +734,9 @@
     {
       "title": "Drax cleared after investigation into sourcing of wood pellets - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNzlQZ2hNSjdsYmNMR2s0MHNmT2YyYUhsRFVBcFFDb0VFZ2wtb0d6bFZ5SGt5WG1uc04wLUR2RllCLTNaaExUbGVuN2hkTUphU1hNMVJDeWlNYzcxX2ZvWFlBZjhfaXF2Z2dnTTNORGNzeDlWUmt6Zi1PNlFsTkVBSkU1WFJNSEU4UWZBTFhOMDlsWUxWLU9SY2VGSnNaaHBueWY4RHpWTnp1b2UxM3l3VUJwaw?oc=5",
-      "country_context": "Taiwan",
+      "country_context": "Nepal",
       "published": "2026-06-18T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Taiwan",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -990,9 +990,9 @@
     {
       "title": "Drax to stop burning controversial Canadian wood within next year - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU2NXY0NzbVdpR0FyX2RXd1pzdFVkNlFidEVmMV9ISXJDNXdURWRmOTN6WVFhQmctdWxzUW9fMXNsbzNiUFNkM1FJOU5OWTVRQzlITXM3ZjBFdTlDTGxEa1J0QzNnWk5KMGxwb1BqT2dqakhkNGJXSEFQZnM4c28wZlc4MlJwWTlVRHJNaFBQRV9fWVhGeXQ4R3ZvM3pWVjhOTGczZzhmZ2dUcXEyZHRuWE5tdmV6ZHFzZ0VaVHpteGg3SzY2TzJyOQ?oc=5",
-      "country_context": "China",
+      "country_context": "Nepal",
       "published": "2026-02-26T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" China",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -1318,9 +1318,9 @@
     {
       "title": "Wood pellet power is under the microscope like never before - Semafor",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOblZWQTdUZFhMejBEYTFTS3FHX1JuYkFac0U4bTMxVko3WGhVTWpmcHlZcFRlZzdHY0VJbTl2UjVpY0J0RmNqSVREbC00V1dVVW1sRW9CdXFXaEtyZFFhb0xVUnNGMU9Hc0NfRGFKTTFnd3N5WEZJMkM4dmU5cXBZQkc4Q3pUaUdUeWVkWHJrMWJIMVhiR3hqQkNCTkxjWWltMUxIMA?oc=5",
-      "country_context": "China",
+      "country_context": "South Korea",
       "published": "2025-10-28T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" China",
+      "query": "\"wood pellet\" \"importer\" South Korea",
       "classification": "unverified_news_signal"
     },
     {
@@ -1486,14 +1486,22 @@
     {
       "title": "Mieco Chipboard's unit, K-One Corp ink MoU for wood pellet supply deal - The Star",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHE1MWJSOF9OZTdWNzZLZTdIMEl0UWh1aWlSd3dyandIeUJMSUEyVzVpZkdPakluZDJ5Y2NVQ09sSUEyX2l4RUYxUlM5dXRBUVhYZGh3QTQ1dE4xYXhCY3ZiVmk5NGZRM2w1WXQwOTBPZDNMQUowRmJVeE0zMG1ZT1ZUaWJfa2dYSWVMeGxpbTUxWkFBTTVTcV9OTjltMG1GbEFBd0R2LWRGSmZ6QnoxWlNWZEgzZ0tuckg4VFh4S081M0dBRkt4b3I2cW0?oc=5",
-      "country_context": "Singapore",
+      "country_context": "Sri Lanka",
       "published": "2025-08-08T07:00:00+00:00",
-      "query": "\"wood pellet\" \"importer\" Singapore",
+      "query": "\"wood pellet\" \"importer\" Sri Lanka",
       "classification": "unverified_news_signal"
     },
     {
       "title": "PIE Industrial, SkyWorld, NexG, Classita, Hong Seng, Able Global, Favelle Favco, Vestland, Berjaya Assets, Sentoria, Bina Puri, Mieco - The Edge Malaysia",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVNGpCSkZZa2VJd2FEbkxDU19uRTFYUjZuQnpqR1Z4cEg1bzQ2MHFCbFYwQ3BBZHctWlB3YTR5bUZERDFBWWtfM1Y0RmJkZzh5?oc=5",
+      "country_context": "Vietnam",
+      "published": "2025-08-08T07:00:00+00:00",
+      "query": "\"wood pellet\" \"importer\" Vietnam",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "PIE Industrial, SkyWorld, NexG, Classita, Hong Seng, Able Global, Favelle Favco, Vestland, Berjaya Assets, Sentoria, Bina Puri, Mieco - KLSE Screener",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQa1Z4ak94dV9HQlV4MFZDNzdaMno2eDNScVloWWVTenM2MlBLZHR5ajAzby1yZFR6aml0b0x3UVpaWE9wanpIaGpjUjVhNlZQSkh6U1dsZjVseEFpZTl5NTk3MDJoTFhLSGdFNDUxWVgtQ3BOdTc5aE9mb2Y2ZGVMNGVlMUY2ZlFzb0ZSTUk3RUNUWTVQdUpxMlhUYWdZcXhSWmw3MWYyTW81Z1VFQjlvNnYwVk4wTXFvU2tnMGlTQ3V4R1FSRDhDQkpfX3RxSnYyZ1ZOb3dXaVRUSnZMWU5SamhNZGhmZ05vM2FyV3pFVkxVVVNaUXRqUmRkUXVKMEdLRnc?oc=5",
       "country_context": "Malaysia",
       "published": "2025-08-08T07:00:00+00:00",
       "query": "\"wood pellet\" \"importer\" Malaysia",
@@ -1686,9 +1694,9 @@
     {
       "title": "Forest biomass growth to soar through 2030, impacting tropical forests - Mongabay",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDU1cGdZemFqYUNLTHhIU2EtM053TnFrUDZVZ3ZHV3Q3SWFBM3paYWJCaFUtMlZVUHJwTm1mVS0zYmg1ZDNQLWpqaUtkVmFVaEM2QjZkeDE0a0k1Mno1M2ptUW1tbllIZ3pPaE0wNFJDVHRMeUhScWVPT055bXN5cFhxNEdENjdURkFYd0xQaFJZZi1HdXMxSC16OFNBTGc0dEpxMzUta9IBrAFBVV95cUxQRTBfamUxX29qdFE3ZVdNbU04RUxEVmdxTklkTFZYaGlsVWtaR2tVQ0ZLajBYTVJCUzJPWkxKMl9Ga2RaVG91MEV5UWZRTUNzRldDVThDeFVxdXdVeFZ1Vk5wWEgzaXRUVlg0STRWNXJnNy0tdTZraWRhVk1XWGpEcGp4SVROMVhWb050UzlDRzFISXRaTVdHQkhELVA0MjJnZjBZdmRTTzUyMTZJ?oc=5",
-      "country_context": "Nepal",
+      "country_context": "Taiwan",
       "published": "2025-03-06T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" Taiwan",
       "classification": "unverified_news_signal"
     },
     {
@@ -2092,11 +2100,27 @@
       "classification": "unverified_news_signal"
     },
     {
+      "title": "EU wood pellet production, consumption expected to grow in 2024 - Biomass Magazine",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeTZwdnFwSEJwWFIycV81WWdyeFRjckNtYU5YcDZibFdoMjMtN2RyMlNWRTA4VFhRRVU3VkhFQmJnbXB1Y1NTRkhQU0N3QUl6enBHWnZHbmlOc0ctcHFhdVBLdGpaNkt6WGF0c0R4b0k2ZFBXbFhmcWJBRllLMlduVFYzellnSTkwNFl4MmVhdVFNUFBLT1dNVmJoV2hjSWlS?oc=5",
+      "country_context": "India",
+      "published": "2024-07-11T07:00:00+00:00",
+      "query": "\"wood pellet\" \"importer\" India",
+      "classification": "unverified_news_signal"
+    },
+    {
       "title": "Indonesia, Japan to Sign IJEPA Amendment Protocol in September - Tempo.co English",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWTBXdF9Zejcwb3NnY0xOWFgwTkpmbzgzYm1BRzZnZllrcEFGblV1Q1JJVURGbWxSNDg3b3hxbUtFQVJsQ2Zsak5xblpiWkdrRFlYcWVacFgzR2FMbk1MTTJoU00yUWotWEpOY0ZiQWVMcFlmY2hwdnVsYUlrWVpidG9aNlRZWlFZSHRyV3ZPOTkzRkhwWWtnTW53?oc=5",
       "country": "Indonesia",
       "published": "2024-07-06T07:00:00+00:00",
       "query": "\"wood pellet\" procurement Indonesia",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "The Guadeloupe Power Plant Converted to Biomass: A Major Step Forward - energynews.pro",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUUVYWmpWcnFOaTNYTGx0eHRjQnR0S2ZKWDV2d0MzM2I0WXZGQ1dGdXVUOGJDcUV3Wl9SeF9uYTQwTm9qcTZKb3VIdm1jSk1fbUJXa1VBc1ZGUERrWnA5c0VFZzRHN1FlRG02dUdxZklSRUpBdXpGTFFpYlpXMmVRc1Utai1xc2xsQ2JNWXlmemF2Vm1OQ3c?oc=5",
+      "country_context": "United Arab Emirates",
+      "published": "2024-07-04T07:00:00+00:00",
+      "query": "\"wood pellets\" \"power plant\" United Arab Emirates",
       "classification": "unverified_news_signal"
     },
     {
@@ -2238,9 +2262,9 @@
     {
       "title": "Drax: UK power station still burning rare forest wood - BBC",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UZkNzOXRoUU5hb1JaWlZ4dS0yN1pyQmJDRFBhblZ1akV1LUJxS21ua3ZpWnQ2cThmTmkxc0VFdVk0R3lrOV8tUExtVFJtOXV2SHpfTzVIdDBMUHdzTlBGUXhwaFBVZw?oc=5",
-      "country_context": "Bangladesh",
+      "country_context": "Turkey",
       "published": "2024-02-28T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Bangladesh",
+      "query": "\"wood pellets\" \"power plant\" Turkey",
       "classification": "unverified_news_signal"
     },
     {
@@ -2414,9 +2438,9 @@
     {
       "title": "World's Largest Wood Pellet Plant: world record in Waycross, Georgia - worldrecordacademy.org",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONEhxZjJ5N1RTbEJrdzhCa3VFUEJkSDZxMnBBM0dseExLSjc0Wm5qbVdkQXN0TGtjZjY2LVVHQUszOUpNUHhCX2VzYUVfQzhUSVd1Nm9HdC1VbGlFLTVZblpfU1N0Vy04QXpnLUdMd2FMQUp1LTd2aUdkdGx2bDUwM1cxbEdhdld5Qm5zcHlPYjRpYXVZTFg3YURET0JWUXpLZTlkcHZSckhQNXkzVnBWdHJLVQ?oc=5",
-      "country_context": "Nepal",
+      "country_context": "Qatar",
       "published": "2023-09-08T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" Qatar",
       "classification": "unverified_news_signal"
     },
     {
@@ -2510,9 +2534,9 @@
     {
       "title": "Drax-owned wood pellet plant in US broke air pollution rules again - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT2I2TWxNMDNVOFZGVjR6aDRVamtzZ1ZCODVTcURpVTlCMDlTaUpCeU9WT0pjaGFmUERYLXM4dUU5M0RmWE9Rd0IzMGg3TmdsWkNHRWNJTWc0QXJWLTZtTWxmXzJPMC1OT0NkMkFLVUNDaWdrQ3VEWW43UVlOaGdvSFk3MVVZYmc4VF9LTWhGVVdHTDlwUnZObVk5ZzgtekkxdUNvLTNhRnR0NXpQc0NOM3lPOWFFTDZwYUNWVWlNUWxHTThTZ0ZKUzFGNExFdDVncG12VUlpWmt6UmZpMEFXLWdnSDdIWXdTd1E?oc=5",
-      "country_context": "Saudi Arabia",
+      "country_context": "Nepal",
       "published": "2023-05-29T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Saudi Arabia",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -2662,9 +2686,9 @@
     {
       "title": "Drax: UK power station owner cuts down primary forests in Canada - BBC",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYRnJ5ejY4ajZrMXQxcm1mUVh1RzhxUHRTOUJYblZIU3hrd29zMWxaMUstS2gtX1YzQ1ZPdUY2bzlkdU1tYnBfYXVOMHJ2b0doSExVajNHbmh1TzRrM1QzZThkWQ?oc=5",
-      "country_context": "Nepal",
+      "country_context": "Uzbekistan",
       "published": "2022-10-02T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" Uzbekistan",
       "classification": "unverified_news_signal"
     },
     {
@@ -2932,6 +2956,14 @@
       "classification": "unverified_news_signal"
     },
     {
+      "title": "Mishcon Purpose advises on landmark complaint that Drax is ‘greenwashing’ woody biomass emissions - Mishcon de Reya LLP",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYUkzNGw4S21qLWRFWllpZ0ZWQmZiZ3NsT21LVjd0SGMyWXUtRHUyenRLa2h0MDhsTklxQ05PbDNBTjVERDVyZ2tTcWpyaXBhcC1oamxybURTRDlMNjZQVzVnTXAxSUlCMzU2aHBTRlFINXUyNzZKRmRkeDZwODV5a0ZkOTE3cDRvcDJQQWhrR2dmZzNuRnN0bDNCSlBEWEphVkp3aUhqOW0tMk5rRUIxbQ?oc=5",
+      "country_context": "United Arab Emirates",
+      "published": "2021-10-27T07:00:00+00:00",
+      "query": "\"wood pellets\" \"power plant\" United Arab Emirates",
+      "classification": "unverified_news_signal"
+    },
+    {
       "title": "Biomass Pellets Offer a Carbon-Neutral Alternative to Coal - POWER Magazine",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOE9Ea1lpMHIyMUFwZk9uaDFQa2ZNaElLQzM1WnRUTkpad2RTbUdvak1GY2xFa05HajVZazZQelJVYXRxNGlSRFduQ202M0M4eXpuZ1pwUEItWWZqQWpWTXFhOWhmV0Rvem5aTXJMYWNLMjBfVUlhWFZNeFFYRUozZmREWHUzVjBHOUQ2WA?oc=5",
       "country_context": "India",
@@ -3094,9 +3126,9 @@
     {
       "title": "United Arab Emirates's Wood Pellets Market Report 2026 - Prices, Size, Forecast, and Companies - IndexBox",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRUVXRmpiaVB0N1Zrb1pwazJPZ1hQalBkNUw4eWljMUFBV2hwMXVkYTllM25HdTFyQjJWTE9HZ2Y1NldMYkpQR2RfZ1lVbzBmSDJKYUE5bmg0d2lxSE8zVEJxNlFaaTBZUEIzak1DQk41dkRERGlPOU5jSXpiWXNVX3Fhd2lxbDJJVXBCOThwTWpkVjdseU84VVdzTmxKZXVSVFNoR3JKTjBPYXVBdjU1VXVJd1Q?oc=5",
-      "country_context": "Saudi Arabia",
+      "country_context": "United Arab Emirates",
       "published": "2019-06-27T12:08:38+00:00",
-      "query": "\"wood pellets\" \"buy\" Saudi Arabia",
+      "query": "\"wood pellets\" \"buy\" United Arab Emirates",
       "classification": "unverified_news_signal"
     },
     {
@@ -3366,9 +3398,9 @@
     {
       "title": "BEE Ghent Biomass Power Plant, Port of Ghent, Belgium - Power Technology",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNTdOWEdMcFJSczMzZ3FUS3d2ejY5Y2xSaVozRGJPZTN6bWg4eVpldFRST213QWd1Q0dNNnVKemxwSDBsVWc2aFJaOUsxRTM4dnBuNU9lZTU5aW9hU2RqZk05R3I5Si04V3hCZE9la0FhQmNkZlYweEJKS0FBVXpQNklYR1AzU3ZoZ2lfTktLZw?oc=5",
-      "country_context": "Nepal",
+      "country_context": "Bahrain",
       "published": "2016-03-11T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" Bahrain",
       "classification": "unverified_news_signal"
     },
     {
