@@ -1,8 +1,32 @@
 {
-  "updated_at": "2026-12-26T07:58:59.398731+00:00",
+  "updated_at": "2026-12-27T07:59:25.228896+00:00",
   "source": "Google News public RSS",
   "disclaimer": "News results are not proof of imports or buyer intent. Country is query context.",
   "items": [
+    {
+      "title": "China's wood-processing profits slump 40.7% in January-November - Lesprom Network",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUxnNXpKUEY1VEtlWnp1bzFYcjVPSVpwS0JTNGhYZzlWZmJSZjN3VC1vSWJheXh3YWZrRG9JRkViZUhrSXBKLWVnY2t1Um43YmlNZGhWQzVHWG1GSXFNLXJScFRGVHJaemtoUzZSenNUaHVDZjUwRThITDJNQU5TQVpXNW11R3VPbU9YSlRpdGNuQ3M0eG05SUluRHBDSHJNVEJj?oc=5",
+      "country_context": "China",
+      "published": "2026-12-27T04:09:37+00:00",
+      "query": "\"wood pellets\" \"buy\" China",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "$23 mln biomass pellet plant breaks ground in central Vietnam - Theinvestor",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2JoZFg3WnJOYTU5emxpV19XckxMdzRvcnlGb1Z4VU5aV09KRDNKVzFmX1pxWGh5UjR6Xy1fX1BOWUNLNFUxWmFaTWItc2VkRzg1OVhVUUFYVXVZY3VwQmRJNGJpanpUN0ZZQ2d2UTE3Z0h0UzlWZVNUbmliTERuTWQ3VW9qTngzVTUteVNRRmZ0U29ZSXliT2hWWQ?oc=5",
+      "country_context": "China",
+      "published": "2026-12-26T15:17:00+00:00",
+      "query": "\"wood pellets\" \"power plant\" China",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "Imports of wood pellets to Japan expand 36.8% in November - Lesprom Network",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaDRxUjB5ZXdwdXNVZ0dVd3M0VHltQ0FPbmNwRXhmY3hBbTRqcFBsVHA2blpsVWtSRnpQdFdNSEhZYzROcjNZc1NzSEpsYkF0MS1Ob0xSNWlGTENTZlJaNllnLUdDNzNOOHpPV25fa1hrcTVtbmFWUWxyYzI1bGhicmlFUFVxdXA4MHhDOWEtMDV2Q3JYT3Z6LWZWTDQ?oc=5",
+      "country_context": "China",
+      "published": "2026-12-26T01:58:05+00:00",
+      "query": "\"wood pellets\" \"buy\" China",
+      "classification": "unverified_news_signal"
+    },
     {
       "title": "South Korea Funds Research on Cleaner Heating and Carbon Credits in Uzbekistan - The Times Of Central Asia",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWjMzMkVlMjNYMlpVeGtncmZsZFZTQmZXSlAtd01RZVZ4aUNWVzhhQlhhV0lnTEEtV1ZMTzFxWEdONmp2aUE4TjNSbDc5d3M0cmF6Skt6YVVLQk4zSDFldjc0Q2hrcDhFY05KR0NvWll4aVpLUGJJLWdRYXdXWTc0aF9zQQ?oc=5",
@@ -398,9 +422,9 @@
     {
       "title": "New Brunswick coal-fired generating station switching to wood pellets - CTV News",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNU5SaTgySXM4QTVxYVhhRFcxQW13STVpcDJRMzlUTERYRFBiWjc4R0FtY01pemRfQ256YWhQUzYyWHRWVVFWa0xqNy1UOXhCWFJYdGF2MHZEUnpkOWV4OFhBZV9vcnYzajk5Rnd6djlrVHRCSFZVbGNNVktuZ0VQQlVXdlhyMG42ZHZrTmRQRjJlckE1QXl2ZmFHb2tDVnRjUHZxS1RyQlBrLXlNZ0lkdFdzLUw1WUd4RTlfdjNkWHZwNDltSkhNMVBtdVE5QQ?oc=5",
-      "country_context": "Jordan",
+      "country_context": "China",
       "published": "2026-09-17T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Jordan",
+      "query": "\"wood pellets\" \"power plant\" China",
       "classification": "unverified_news_signal"
     },
     {
@@ -783,7 +807,7 @@
       "title": "Erex announces plans to construct 112 MW biomass power plant in Japan - Biomass Magazine",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSEUtY1FORjM3dWp0SUVzVnA1a0VuNGVGWlJiVnNzbGhxb3AtaWM1Y1NHRGxtc3duX28tYVJOUzlVT1Iyc1VHVEFSTU1ab2hGLWlzVnZKWFZuNW40MjBQcmhCTTNfTlh4UnNhR3lIa1d6T041bndOR2ZoVlp2YjVfWFRyS0lZTkxPQjh3NTQwRzRzWFk1N1BxQmJEZ2M0QXE1LTlBUnNiT0NCQQ?oc=5",
       "country_context": "Japan",
-      "published": "2026-05-27T07:00:00+00:00",
+      "published": "2026-05-27T23:09:35+00:00",
       "query": "\"wood pellets\" \"power plant\" Japan",
       "classification": "unverified_news_signal"
     },
@@ -1038,9 +1062,9 @@
     {
       "title": "Drax insiders privately raised concerns over its sustainability claims, court papers show - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTmhjYzI3OVF4UVlkUjZKeEhjNXA2dE5fVE5fRUZETjU4RlQ3RWpTVnFSTExZSGozY1pnY095VDJkYUxUUEJ2Mmk4TWpaekV2V3Fad3ZsV3hjUzJwSGpxYngxWjJzd3dGYmIzbDFFMVVuR0VTSHFycDM5X2dJUWZqQUFuUFFhdXZKcWF0SU9UM2EtbG5VM19IbUtFMUsxbGNiMmYw?oc=5",
-      "country_context": "Saudi Arabia",
+      "country_context": "Nepal",
       "published": "2026-02-04T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Saudi Arabia",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -1270,9 +1294,9 @@
     {
       "title": "Drax power plant to go on earning ‘over £1m a day’ from burning wood pellets - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMjZCWlZOSHg3cUxaOFJ3M3N6TzZ2OGJXcWZpVGQ3RE9OZGFOM3owZl9OLWpDRUphNE9hbjRUVmNmbW5abUlvZ0Jfa2ExOGJpRzQ0NU1ua3BwU296LTVCZzJPUEVVRjRfbk56M2l4bnhGRXhLbXpVSWpIeFhJay05QldDNUdCQlhMTXBrZmFhQ1N5RTZxbFZISjlWaEdVWEJCTEtjOFdLUjVOeHlXUVBHdUVSUkVjc0RiZ1A5SV9xcw?oc=5",
-      "country_context": "Bahrain",
+      "country_context": "Nepal",
       "published": "2025-11-05T08:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Bahrain",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -2526,9 +2550,9 @@
     {
       "title": "Drax power plant could lose subsidies over compliance - BBC",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xcUdGNEt1bVJJRHdtWHdfamY3dC15cnhuazZ2QjdNOFViSUZSci1DRjB6MVY3YTNTYjdtc0V4Z3VrcTVNRW5McTVmWU5JSFVjUXdyWHJDaktqdUR3R3ZaMGJ3LWV0a2dUeHB5TmJ2ZVRkZ0k?oc=5",
-      "country_context": "Nepal",
+      "country_context": "Turkey",
       "published": "2023-07-04T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Nepal",
+      "query": "\"wood pellets\" \"power plant\" Turkey",
       "classification": "unverified_news_signal"
     },
     {
@@ -2726,9 +2750,9 @@
     {
       "title": "Burning imported wood in Drax power plant ‘doesn’t make sense’, says Kwarteng - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUxSQWxHVzNIMnVKR21Iby1nV2liZmxXUEZ1OWk1VDRPSXEtWUdNbUltU09qYU5rQjhkVjEta2p4ZDlJQXJiZjNmYzg1a2xpUHFLZnZJZ3U0bHIya1Nlb1lvd1p1d2U2RHR4SFF5WDExSlF1X2Zub1dLeFFSZ09kaUxucXZ0bWVadm93bEZwLVl1RU9BRVhMWkJtODlhQklSWEl3U1FlZkhfQkJRaUd5c3RqUkQyM2M1N2dLM2dqT3B2bzQ?oc=5",
-      "country_context": "Turkey",
+      "country_context": "Nepal",
       "published": "2022-08-12T07:00:00+00:00",
-      "query": "\"wood pellets\" \"power plant\" Turkey",
+      "query": "\"wood pellets\" \"power plant\" Nepal",
       "classification": "unverified_news_signal"
     },
     {
@@ -3004,11 +3028,19 @@
       "classification": "unverified_news_signal"
     },
     {
+      "title": "SC&T office spotlight: Kuala Lumpur - Samsung C&T Newsroom - 삼성물산 뉴스룸",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMFh2YlRHZWMwM1NFcmtmVlVtdW5QanZtWjI0MnFDRFV3SnEwdnppMG84MklDNGE1RmlOWnRsS0xFeXBOWlBRUThXTXI2empLRHBCVVF6OUFBVkdDRWFPTkFveGpDdTFvTzdaaE8tRkQ1Y1BITkdxY0Z1YnBuWXdHMkcxWFoxUUlsWVoyeTE0YVZjNTNicE9CS0hpUzBKQlh1ekxR?oc=5",
+      "country_context": "Malaysia",
+      "published": "2021-03-26T07:00:00+00:00",
+      "query": "\"wood pellets\" \"power plant\" Malaysia",
+      "classification": "unverified_news_signal"
+    },
+    {
       "title": "Drax scraps plan for Europe's largest gas plant after climate protests - The Guardian",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOejlzVElxdTdiWDJ6Rm1YYm9mNWQzZk5XZHU1TnBtbEE5alZteFU0MTlzZkZad0trN3ZWQ1hDcmdSZlZfQ0VfeGV1TFhGRm1laHctUU0tUDF0VmVvTmppYVFFUTJUVFlBUUFOXzRISFBSU3JEUTQzV0RFZ1RzZXE0cUVIdC1TcndEZFRFSnIxdDVjWEcyS0NtbGZrX2Nkc0Q4THk1MA?oc=5",
       "country_context": "United Arab Emirates",
       "published": "2021-02-25T08:00:00+00:00",
-      "query": "\"wood pellets\" \"buy\" United Arab Emirates",
+      "query": "\"wood pellets\" \"power plant\" United Arab Emirates",
       "classification": "unverified_news_signal"
     },
     {
@@ -3321,6 +3353,14 @@
       "country_context": "South Korea",
       "published": "2017-08-11T07:00:00+00:00",
       "query": "\"wood pellets\" \"power plant\" South Korea",
+      "classification": "unverified_news_signal"
+    },
+    {
+      "title": "South Korea, Japan wood pellet imports near records in late 2016 - Biomass Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONVUwTm1XdHowcmNyblhrcXI4MGxNZjNJZ0w1OHprRTU4eGtKRWl3bV92Q2E0c3Q4amY5LVZOSE9pM0p3ZGJlbi1ZalN3bmVmQkVZVU4zLXh6cW5vbFBtV29mMDdqMkp1ZUFJaDBsV2l4MDRXTHZKR2RaVHhlMERXOUlLbURhaDdhcktDakllZ0VTRUtaN0RjX2FvN1BiSXR3WVRlcGJqUlF6QQ?oc=5",
+      "country_context": "South Korea",
+      "published": "2017-06-25T07:00:00+00:00",
+      "query": "\"wood pellet\" \"importer\" South Korea",
       "classification": "unverified_news_signal"
     },
     {
