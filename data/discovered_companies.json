@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-29T11:30:04.099096+00:00",
+  "updated_at": "2026-12-30T11:08:43.239327+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 419,
+    "articles_checked": 389,
     "candidate_records": 11,
-    "feed_errors": 1
+    "feed_errors": 14
   },
   "items": [
     {
@@ -167,8 +167,73 @@
   ],
   "errors": [
     {
-      "country": "Japan",
+      "country": "Vietnam",
+      "sector": "power_generation",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Vietnam",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Thailand",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Malaysia",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Malaysia",
       "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Malaysia",
+      "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Malaysia",
+      "sector": "pellet_distribution",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Singapore",
+      "sector": "power_generation",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Singapore",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Philippines",
+      "sector": "pellet_distribution",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Indonesia",
+      "sector": "power_generation",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Indonesia",
+      "sector": "industrial_heat",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Indonesia",
+      "sector": "bbq_smoking",
+      "error": "HTTPError"
+    },
+    {
+      "country": "Bangladesh",
+      "sector": "power_generation",
       "error": "HTTPError"
     }
   ]
