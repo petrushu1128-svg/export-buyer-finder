@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-31T11:27:32.447916+00:00",
+  "updated_at": "2027-01-01T11:42:32.849375+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 409,
+    "articles_checked": 420,
     "candidate_records": 11,
-    "feed_errors": 4
+    "feed_errors": 3
   },
   "items": [
     {
@@ -167,22 +167,17 @@
   ],
   "errors": [
     {
-      "country": "Vietnam",
-      "sector": "pellet_distribution",
+      "country": "Cambodia",
+      "sector": "industrial_heat",
       "error": "HTTPError"
     },
     {
-      "country": "Singapore",
-      "sector": "pellet_distribution",
+      "country": "Myanmar",
+      "sector": "power_generation",
       "error": "HTTPError"
     },
     {
-      "country": "Philippines",
-      "sector": "bbq_smoking",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Indonesia",
+      "country": "Saudi Arabia",
       "sector": "power_generation",
       "error": "HTTPError"
     }
