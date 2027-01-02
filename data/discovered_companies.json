@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T11:42:32.849375+00:00",
+  "updated_at": "2027-01-02T10:44:04.184777+00:00",
   "source": "Google News public RSS",
   "method": "public_news_candidate_extraction_v5.3",
   "disclaimer": "UNVERIFIED news mentions only. Country is search context, not confirmed HQ. No company size, actual pellet use, purchase intent, website, or email verified.",
   "stats": {
     "queries_attempted": 152,
-    "articles_checked": 420,
+    "articles_checked": 414,
     "candidate_records": 11,
-    "feed_errors": 3
+    "feed_errors": 1
   },
   "items": [
     {
@@ -167,17 +167,7 @@
   ],
   "errors": [
     {
-      "country": "Cambodia",
-      "sector": "industrial_heat",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Myanmar",
-      "sector": "power_generation",
-      "error": "HTTPError"
-    },
-    {
-      "country": "Saudi Arabia",
+      "country": "Japan",
       "sector": "power_generation",
       "error": "HTTPError"
     }
